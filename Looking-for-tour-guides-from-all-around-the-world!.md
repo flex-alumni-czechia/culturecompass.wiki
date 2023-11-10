@@ -22,3 +22,10 @@ Of course, in case something comes up later, and you would no longer wish for yo
 ### **Please submit your videos until November 22 using [this link](https://forms.gle/DbaAkLovKXgbw8yi7).** You need a Google account to use the form. In case you don’t have a Google account or you are having technical difficulties, please reach out to me. You can find my contact information below.
 
 We are all looking forward to getting to know your local communities! Thank you very much for taking the time for this activity, we appreciate it a lot!
+
+### Contact details
+
+**WhatsApp and Telegram:** +420 797 726 146
+**Email:** mbednar@americancouncils.org
+**Instagram:** [mates_010](https://instagram.com/mates_010)
+**Facebook:** [Matej Bednar](https://www.facebook.com/matej.bednar.54)
