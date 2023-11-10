@@ -1,6 +1,7 @@
 
 <img width="100" alt="FLEX Alumni Czechia Logo" src="https://github.com/flex-alumni-czechia/culturecompass/assets/150486011/b32f4e48-3085-4a5b-85eb-385d6e055e8a">
 
+
 **Hi!**
 
 I am Matej – the FLEX Program Alumni Coordinator from Czechia – and I am reaching out to you together with my other fellow FLEX and YES Alumni Coordinators.
