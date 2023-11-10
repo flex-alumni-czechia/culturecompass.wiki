@@ -19,6 +19,6 @@ Where would the videos go afterwards?
 
 Of course, in case something comes up later, and you would no longer wish for your video to be featured in the online gallery, you have the right for your video not to be published or to be taken down. In case of any issues, please reach out to me anytime! In the EEA, this right is also protected by the GDPR directive.
 
-Please submit your videos until November 22 using [this link](https://forms.gle/DbaAkLovKXgbw8yi7). You need a Google account to use the form. In case you don’t have a Google account or you are having technical difficulties, please reach out to me. You can find my contact information below.
+### **Please submit your videos until November 22 using [this link](https://forms.gle/DbaAkLovKXgbw8yi7).** You need a Google account to use the form. In case you don’t have a Google account or you are having technical difficulties, please reach out to me. You can find my contact information below.
 
 We are all looking forward to getting to know your local communities! Thank you very much for taking the time for this activity, we appreciate it a lot!
