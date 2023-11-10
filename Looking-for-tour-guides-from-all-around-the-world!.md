@@ -26,6 +26,9 @@ We are all looking forward to getting to know your local communities! Thank you 
 ### Contact details
 
 **WhatsApp and Telegram:** +420 797 726 146
+
 **Email:** mbednar@americancouncils.org
+
 **Instagram:** [mates_010](https://instagram.com/mates_010)
+
 **Facebook:** [Matej Bednar](https://www.facebook.com/matej.bednar.54)
